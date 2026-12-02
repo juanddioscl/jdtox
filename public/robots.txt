@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /gracias.html
+
+Sitemap: https://jdtox.com/sitemap.xml

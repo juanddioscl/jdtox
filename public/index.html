@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>JDTox · Mentorías de alimentación y hábitos por videollamada</title>
+  <meta name="description" content="Planes de acompañamiento de 7, 15 y 30 días por videollamada para ordenar tu alimentación con recetas de cocina de verdad. Desde Miami, en español o inglés, para cualquier país.">
+  <link rel="canonical" href="https://jdtox.com/">
+  <link rel="alternate" hreflang="es" href="https://jdtox.com/">
+  <link rel="alternate" hreflang="en" href="https://jdtox.com/?lang=en">
+  <meta name="theme-color" content="#0E6B3B">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JDTox">
+  <meta property="og:title" content="JDTox · Si te falta energía, no tienes que hacerlo solo">
+  <meta property="og:description" content="Mentorías de 7, 15 y 30 días por videollamada, con recetas de cocina de verdad. Desde Miami para cualquier país.">
+  <meta property="og:url" content="https://jdtox.com/">
+  <meta property="og:image" content="https://jdtox.com/og.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/gloock-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/img/botella-verde.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "JDTox",
+    "url": "https://jdtox.com",
+    "logo": "https://jdtox.com/img/logo-jdtox.png",
+    "foundingDate": "2017",
+    "description": "Mentorías de alimentación y hábitos por videollamada. Fundada en Bogotá en 2017, con sede en Miami.",
+    "makesOffer": [
+      {"@type": "Offer", "name": "Plan de 7 días", "price": "189", "priceCurrency": "USD"},
+      {"@type": "Offer", "name": "Plan de 15 días", "price": "382", "priceCurrency": "USD"},
+      {"@type": "Offer", "name": "Plan de 30 días", "price": "675", "priceCurrency": "USD"}
+    ]
+  }
+  </script>
+  <script src="/site-config.js" defer></script>
+  <script src="/i18n.js" defer></script>
+  <script src="/common.js" defer></script>
+  <script src="/vendor/gsap.min.js" defer></script>
+  <script src="/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script src="/juices.js" defer></script>
+</head>
+<body data-recipe="verde">
+<div class="leaves" id="leaves" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-ring"><span class="cursor-label"></span></span><span class="cursor-dot"></span></div>
+<div class="vine" id="vine" aria-hidden="true"><span class="vine-fill"></span><svg class="vine-leaf" viewBox="0 0 60 100"><use href="#leaf-logo"/></svg></div>
+<div class="ambient" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true">
+  <defs>
+    <linearGradient id="leaf-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9BE06A"/><stop offset=".55" stop-color="#2FB457"/><stop offset="1" stop-color="#0B7A3E"/></linearGradient>
+    <symbol id="leaf-logo" viewBox="0 0 60 100"><path d="M30 2C53 27 57 66 30 98 3 66 7 27 30 2Z" fill="rgba(255,255,255,.34)" stroke="url(#leaf-g)" stroke-width="4.5"/><path d="M30 17C45 36 47 64 30 85 13 64 15 36 30 17Z" fill="rgba(255,255,255,.2)" stroke="url(#leaf-g)" stroke-width="3.6"/><path d="M30 31C39 44 40 61 30 74 20 61 21 44 30 31Z" fill="url(#leaf-g)"/><path d="M22 14C14 30 13 50 18 66" stroke="rgba(255,255,255,.85)" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 2.5A9.5 9.5 0 0 0 3.8 16.8L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 7.8c.3-.6.6-.6.9-.6h.6c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6a6.6 6.6 0 0 0 3.2 2.8c.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.2.4.4 0 .5-.3 1.3-1.2 1.7-.8.4-1.8.4-3.4-.3a10 10 0 0 1-4.6-4.3c-.7-1.3-.6-2.5-.4-3.1Z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <a class="brand" href="/" aria-label="JDTox, inicio"><span class="logo" aria-hidden="true"></span></a>
+  <nav class="nav" aria-label="Principal">
+    <details class="menu">
+      <summary data-i18n="menu">Menú</summary>
+      <ul>
+        <li><a href="#planes" data-i18n="nav.plans">Planes</a></li>
+        <li><a href="#recetas" data-i18n="nav.recipes">Jugos y recetas</a></li>
+        <li><a href="#profesionales" data-i18n="nav.pros">Profesionales</a></li>
+        <li><a href="#nosotros" data-i18n="nav.about">Nosotros</a></li>
+        <li><a href="#comunidad" data-i18n="nav.community">Comunidad</a></li>
+        <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+      </ul>
+    </details>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-set-lang="es" lang="es">ES</button>
+    <button type="button" data-set-lang="en" lang="en">EN</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- INICIO: los tres jugos son lo primero -->
+<section class="hero" id="inicio" aria-labelledby="hero-title" data-bloom="tl tr">
+  <div class="hero-stage" id="recetas">
+    <span class="logo logo-hero" role="img" aria-label="JDTox, un estilo de vida saludable"></span>
+    <div class="carousel" id="carousel" role="group" aria-label="Jugos JDTox" data-i18n-aria="rec.pick">
+      <div class="ring" id="ring">
+        <button type="button" class="bottle-card" data-juice="verde" aria-label="Abrir el jugo Verde" data-i18n-aria="open.verde"><span class="floor"></span><img class="bottle-img" src="/img/botella-verde.webp" width="364" height="900" alt="" fetchpriority="high"></button>
+        <button type="button" class="bottle-card" data-juice="rojo" aria-label="Abrir el jugo Rojo" data-i18n-aria="open.rojo"><span class="floor"></span><img class="bottle-img" src="/img/botella-rojo.webp" width="352" height="900" alt=""></button>
+        <button type="button" class="bottle-card" data-juice="blanco" aria-label="Abrir el jugo Blanco" data-i18n-aria="open.blanco"><span class="floor"></span><img class="bottle-img" src="/img/botella-blanco.webp" width="350" height="900" alt=""></button>
+      </div>
+    </div>
+    <div class="orbit-ui">
+      <button type="button" class="glass orbit-btn orbit-prev" id="orbit-prev" aria-label="Jugo anterior" data-i18n-aria="orbit.prev"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="orbit-hint"><span id="orbit-desc" aria-live="polite"></span><small data-i18n="orbit.tap">Toca la botella para verla por dentro</small></p>
+      <button type="button" class="glass orbit-btn" id="orbit-next" aria-label="Siguiente jugo" data-i18n-aria="orbit.next"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+
+  <div class="hero-copy">
+    <h1 id="hero-title" data-i18n="hero.title">Si te falta energía, no tienes que hacerlo solo.</h1>
+    <p class="lead" data-i18n="hero.lead">Mentorías por videollamada de 7, 15 o 30 días para ordenar cómo comes, con recetas de cocina de verdad. Desde Miami, en tu idioma, estés donde estés.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#quiz" data-i18n="hero.cta">Encontrar mi plan</a>
+      <a class="link" href="#planes" data-i18n="hero.prices">Ver precios</a>
+    </div>
+    <p class="proof" data-i18n="hero.proof">122.000 personas en nuestra comunidad de Facebook. El 96% de las reseñas nos recomienda.</p>
+  </div>
+
+  <!-- Un jugo por dentro: la botella se desarma en sus ingredientes -->
+  <div class="compo" id="compo" role="dialog" aria-modal="true" aria-labelledby="compo-title" hidden>
+    <div class="compo-bg" aria-hidden="true"><canvas class="compo-water" id="compo-water"></canvas><i class="bubble"></i><i class="bubble"></i><i class="bubble"></i><i class="bubble"></i><i class="bubble"></i></div>
+    <button type="button" class="glass compo-close" id="compo-close" aria-label="Cerrar" data-i18n-aria="close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="compo-scene" id="compo-scene">
+      <span class="splash" aria-hidden="true"></span>
+      <img class="compo-bottle" id="compo-bottle" src="/img/botella-verde.webp" alt="" width="364" height="900">
+      <ul class="ings" id="ings"></ul>
+    </div>
+    <div class="glass compo-info">
+      <h2 id="compo-title" class="compo-name"></h2>
+      <p class="compo-desc" id="compo-desc"></p>
+      <div class="compo-why" id="compo-why"></div>
+      <p class="compo-allergy" data-i18n="rec.allergy">Aviso de alergias: nuestras recetas pueden contener frutos secos (almendra), gluten (avena), cítricos y otros alérgenos. Si tienes alguna alergia o intolerancia, cuéntanos en tu ficha y consulta a tu médico.</p>
+      <a class="btn btn-primary" href="#quiz" id="compo-cta" data-i18n="compo.cta">Quiero un plan con este jugo</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee">
+  <span>jdtox</span><span class="m-verde">Verde</span><span>un estilo de vida saludable</span><span class="m-rojo">Rojo</span><span>jdtox</span><span class="m-blanco">Blanco</span><span>Bogotá</span><span>Miami</span>
+  <span>jdtox</span><span class="m-verde">Verde</span><span>un estilo de vida saludable</span><span class="m-rojo">Rojo</span><span>jdtox</span><span class="m-blanco">Blanco</span><span>Bogotá</span><span>Miami</span>
+</div></div>
+
+<!-- MENTORÍAS: el centro de la propuesta -->
+<section class="mentor" id="mentorias" aria-labelledby="men-title" data-bloom="tl">
+  <div class="mentor-head">
+    <h2 id="men-title" data-i18n="men.title">Mentorías para un cambio real en tu vida</h2>
+    <div class="mentor-copy">
+      <p class="mentor-lead" data-i18n="men.lead">El éxito no se mide solo por lo que logras afuera: también se construye en cómo cuidas tu cuerpo cada día. Una carrera exigente, un negocio que crece o una familia que cuenta contigo necesitan a alguien con foco, disciplina y energía para sostenerlo.</p>
+      <p data-i18n="men.lead2">Si sientes que algo te falta, empieza por tus hábitos. En nuestras mentorías, la alimentación, la rutina y el cuidado personal se vuelven parte de tu camino al éxito.</p>
+    </div>
+  </div>
+  <ul class="progs" id="programas">
+    <li class="prog glass" data-program="mentoria">
+      <img class="prog-art" src="/img/prog-mentoria.webp" alt="" width="610" height="662" loading="lazy" decoding="async">
+      <p class="prog-tag" data-i18n="prog.mentoria.tag">Incluye 3 meses gratis de la App JDTox</p>
+      <h3 data-i18n="prog.mentoria.n">Mentoría + App JDTox</h3>
+      <p class="prog-price"><span class="cur">US$</span><b data-price="mentoria">180</b> <small data-i18n="prog.once">pago único</small></p>
+      <p class="prog-d" data-i18n="prog.mentoria.d">Coaching personalizado para cuidarte con método. Empezamos con una asesoría para conocer tu punto de partida y tu objetivo, y desde ahí armamos tu guía, con la App JDTox para llevarla siempre contigo.</p>
+      <ul class="prog-list">
+        <li data-i18n="prog.mentoria.1">Asesoría inicial: tu punto de partida y tu objetivo</li>
+        <li data-i18n="prog.mentoria.2">Curso de cuidado, rutinas y alimentación</li>
+        <li data-i18n="prog.mentoria.3">Coaching personalizado</li>
+        <li data-i18n="prog.mentoria.4">3 meses gratis de la App JDTox</li>
+      </ul>
+      <button type="button" class="btn btn-primary" data-buy="mentoria" data-i18n="prog.buy">Comprar</button>
+    </li>
+    <li class="prog glass" data-program="exito">
+      <img class="prog-art" src="/img/prog-exito.webp" alt="" width="558" height="618" loading="lazy" decoding="async">
+      <p class="prog-tag" data-i18n="prog.exito.tag">Cuerpo, hábitos y mentalidad</p>
+      <h3 data-i18n="prog.exito.n">Programa Vida Exitosa</h3>
+      <p class="prog-price"><span class="cur">US$</span><b data-price="exito">650</b> <small data-i18n="prog.once">pago único</small></p>
+      <p class="prog-d" data-i18n="prog.exito.d">Para quien quiere crecer en todo: disciplina, mentalidad, metas y un cuerpo que te acompañe. Cuidarte también es parte de tu éxito.</p>
+      <ul class="prog-list">
+        <li data-i18n="prog.exito.1">Mentalidad, metas y disciplina</li>
+        <li data-i18n="prog.exito.2">Hábitos de alto rendimiento</li>
+        <li data-i18n="prog.exito.3">El cuidado del cuerpo como base</li>
+      </ul>
+      <button type="button" class="btn btn-primary" data-buy="exito" data-i18n="prog.buy">Comprar</button>
+    </li>
+  </ul>
+  <p class="prog-fine" data-i18n="prog.fine">Pago único en dólares con Stripe. Después de pagar te escribimos por correo y WhatsApp con tu acceso. Es acompañamiento educativo: no reemplaza la atención médica ni promete resultados específicos.</p>
+
+  <!-- La App por dentro (vista de ejemplo) y preguntas frecuentes de los programas -->
+  <div class="mentor-more">
+    <div class="app-peek">
+      <div class="phone" role="img" aria-label="Vista de ejemplo de la App JDTox: tu día, tus comidas y tus hábitos" data-i18n-aria="app.alt">
+        <div class="phone-screen" aria-hidden="true">
+          <span class="phone-notch"></span>
+          <div class="ps ps-1">
+            <p class="ps-head"><b data-i18n="app.today">Hoy</b><span data-i18n="app.day">Martes</span></p>
+            <p class="ps-label"><span data-i18n="app.yourday">Tu día</span><span>3/5</span></p>
+            <span class="ps-bar"><i class="w60"></i></span>
+            <ul class="ps-checks">
+              <li class="done" data-i18n="app.c1">Jugo Verde</li>
+              <li class="done" data-i18n="app.c2">Desayuno de tu guía</li>
+              <li class="done" data-i18n="app.c3">Pausa activa, 10 min</li>
+              <li data-i18n="app.c4">Almuerzo de tu guía</li>
+              <li data-i18n="app.c5">Caminata, 20 min</li>
+            </ul>
+          </div>
+          <div class="ps ps-2">
+            <p class="ps-head"><b data-i18n="app.meals">Comidas</b><span data-i18n="app.guide">Tu guía</span></p>
+            <ul class="ps-meals">
+              <li><img src="/img/ing/avena.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m1t">Desayuno</small><b data-i18n="app.m1">Avena con banano y canela</b></span></li>
+              <li><img src="/img/ing/fresa.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m2t">Media mañana</small><b data-i18n="app.m2">Jugo Rojo</b></span></li>
+              <li><img src="/img/ing/espinaca.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m3t">Almuerzo</small><b data-i18n="app.m3">Bowl verde con espinaca</b></span></li>
+            </ul>
+          </div>
+          <div class="ps ps-3">
+            <p class="ps-head"><b data-i18n="app.habits">Hábitos</b><span data-i18n="app.week">Esta semana</span></p>
+            <p class="ps-label"><span data-i18n="app.streak">Racha</span><span data-i18n="app.days5">5 días</span></p>
+            <ol class="ps-week"><li class="on">L</li><li class="on">M</li><li class="on">X</li><li class="on">J</li><li class="on">V</li><li>S</li><li>D</li></ol>
+            <p class="ps-label"><span data-i18n="app.water">Agua</span><span data-i18n="app.glasses">6 de 8 vasos</span></p>
+            <span class="ps-bar"><i class="w75"></i></span>
+            <p class="ps-note"><small data-i18n="app.mentor">Tu mentor</small><span data-i18n="app.msg">Buena semana. Mañana probamos el jugo Blanco en el desayuno.</span></p>
+          </div>
+          <p class="ps-tabs"><span class="t1" data-i18n="app.today">Hoy</span><span class="t2" data-i18n="app.meals">Comidas</span><span class="t3" data-i18n="app.habits">Hábitos</span></p>
+        </div>
+      </div>
+      <div class="app-copy">
+        <h3 data-i18n="app.title">Así se ve la App JDTox</h3>
+        <p data-i18n="app.lead">Tu guía, tus comidas y tus hábitos en el teléfono, con los mensajes de tu mentor. Viene incluida 3 meses gratis con la Mentoría.</p>
+        <p class="app-fine" data-i18n="app.fine">Vista de ejemplo: el diseño final de la app puede cambiar.</p>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h3 data-i18n="faq.title">Preguntas frecuentes</h3>
+      <details class="glass">
+        <summary data-i18n="faq.q1">¿Qué pasa después de pagar?</summary>
+        <p data-i18n="faq.a1">Te escribimos por correo y WhatsApp con tu acceso y agendamos contigo la asesoría inicial. Stripe te envía aparte el recibo del pago.</p>
+      </details>
+      <details class="glass">
+        <summary data-i18n="faq.q2">¿Cómo es la asesoría inicial?</summary>
+        <p data-i18n="faq.a2">Es una conversación por videollamada para conocer tu rutina, cómo comes, qué te cuesta y qué quieres lograr. Con eso definimos tu objetivo y armamos tu guía.</p>
+      </details>
+      <details class="glass">
+        <summary data-i18n="faq.q3">¿Necesito experiencia o estar en forma?</summary>
+        <p data-i18n="faq.a3">No. Partimos de donde estás hoy y avanzamos a tu ritmo.</p>
+      </details>
+      <details class="glass">
+        <summary data-i18n="faq.q4">¿Qué incluye la App JDTox y qué pasa después de los 3 meses?</summary>
+        <p data-i18n="faq.a4">Tu guía, tus comidas, tus rutinas y el seguimiento de tus hábitos. El pago es único: nada se renueva ni se cobra solo. Antes de que terminen los 3 meses te contamos cómo seguir, si quieres.</p>
+      </details>
+      <details class="glass">
+        <summary data-i18n="faq.q5">¿En qué se diferencia el Programa Vida Exitosa?</summary>
+        <p data-i18n="faq.a5">Además del cuidado del cuerpo, trabaja mentalidad, metas, disciplina y hábitos de alto rendimiento, para quien quiere crecer en todas las áreas de su vida.</p>
+      </details>
+      <details class="glass">
+        <summary data-i18n="faq.q6">¿Esto reemplaza a un médico o nutricionista?</summary>
+        <p data-i18n="faq.a6">No. Es acompañamiento educativo sobre hábitos y alimentación. Si tienes una condición médica, estás embarazada o tomas medicamentos, consulta a tu médico antes de cambiar tu alimentación.</p>
+      </details>
+    </div>
+  </div>
+
+  <dialog class="buy" id="buy" aria-labelledby="buy-title">
+    <form class="buy-card glass" id="buy-form" novalidate>
+      <button type="button" class="glass buy-close" id="buy-close" aria-label="Cerrar" data-i18n-aria="close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <h2 id="buy-title" data-i18n="buy.title">Completa tu compra</h2>
+      <p class="buy-what"><b id="buy-name"></b><span><span class="cur">US$</span><span id="buy-price"></span></span></p>
+      <div class="row">
+        <label class="field"><span data-i18n="f.name">Nombre completo</span><input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+        <label class="field"><span data-i18n="f.email">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        <label class="field"><span data-i18n="f.phone">WhatsApp (con código de país)</span><input name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 \(\)\-]{7,24}" placeholder="+1 305 000 0000"></label>
+        <label class="field"><span data-i18n="f.country">País</span><input name="country" autocomplete="country-name" required maxlength="60"></label>
+      </div>
+      <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="buy.terms">Leí y acepto los <a href="/terminos.html" target="_blank">Términos</a> y la <a href="/privacidad.html" target="_blank">Política de privacidad</a>.</span></label>
+      <label class="check"><input type="checkbox" name="adult" required><span data-i18n="review.adult">Soy mayor de 18 años, o tengo la autorización de mi madre, padre o tutor legal.</span></label>
+      <p class="pay-error" id="buy-error" role="alert" hidden></p>
+      <button type="submit" class="btn btn-primary" id="buy-pay" data-i18n="buy.pay">Ir al pago</button>
+    </form>
+  </dialog>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="how" aria-labelledby="how-title" data-bloom="br">
+  <h2 id="how-title" data-i18n="how.title">Así funciona</h2>
+  <div class="how-track"><span class="how-line" aria-hidden="true"></span>
+  <ol class="how-steps">
+    <li><strong data-i18n="how.1t">Eliges tu plan</strong><span data-i18n="how.1">7, 15 o 30 días. Con productos congelados entregados en tu zona, o solo la mentoría si vives en otro país.</span></li>
+    <li><strong data-i18n="how.2t">Pagas y llenas tu ficha</strong><span data-i18n="how.2">Pago seguro con Stripe en dólares. Nos cuentas tu estatura, peso, medidas y horarios.</span></li>
+    <li><strong data-i18n="how.3t">Hablamos por videollamada</strong><span data-i18n="how.3">Arrancamos con una primera llamada y te acompañamos durante todo el plan.</span></li>
+  </ol>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz" id="quiz" aria-labelledby="quiz-title" data-bloom="tr">
+  <div class="quiz-head">
+    <h2 id="quiz-title" data-i18n="quiz.title">¿No sabes cuál elegir? Cuatro preguntas.</h2>
+    <p data-i18n="quiz.lead">Tus respuestas quedan guardadas para tu ficha, así no las escribes dos veces.</p>
+  </div>
+  <form class="quiz-card" id="quiz-form" novalidate>
+    <div class="q-progress" aria-hidden="true"><span></span></div>
+    <p class="q-count" aria-live="polite"><span data-i18n="quiz.step">Pregunta</span> <b id="q-num">1</b> / 4</p>
+
+    <fieldset class="q-step" data-step="1">
+      <legend data-i18n="quiz.q1">¿Qué te gustaría lograr con nosotros?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="goal" value="energia" required><span data-i18n="goal.energia">Sentir más energía en mi día a día</span></label>
+        <label class="choice"><input type="radio" name="goal" value="orden"><span data-i18n="goal.orden">Ordenar cómo y cuándo como</span></label>
+        <label class="choice"><input type="radio" name="goal" value="cocina"><span data-i18n="goal.cocina">Aprender recetas sanas que sí me gusten</span></label>
+        <label class="choice"><input type="radio" name="goal" value="habitos"><span data-i18n="goal.habitos">Sostener un cambio de hábitos con alguien a mi lado</span></label>
+        <label class="choice"><input type="radio" name="goal" value="probar"><span data-i18n="goal.probar">Es mi primera vez, quiero empezar con algo corto</span></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q-step" data-step="2" hidden>
+      <legend data-i18n="quiz.q2">¿Cuánto mides?</legend>
+      <div class="units" role="radiogroup">
+        <label><input type="radio" name="q-units" value="metric" data-field="units" checked><span data-i18n="units.metric">cm y kg</span></label>
+        <label><input type="radio" name="q-units" value="imperial" data-field="units"><span data-i18n="units.imperial">pies y libras</span></label>
+      </div>
+      <div class="row" data-when="units:metric">
+        <label class="field"><span data-i18n="f.heightCm">Estatura (cm)</span><input type="number" inputmode="decimal" min="100" max="250" step="0.5" data-field="heightCm" required></label>
+      </div>
+      <div class="row" data-when="units:imperial">
+        <label class="field"><span data-i18n="f.ft">Pies</span><input type="number" inputmode="numeric" min="3" max="8" data-field="heightFt" required></label>
+        <label class="field"><span data-i18n="f.in">Pulgadas</span><input type="number" inputmode="numeric" min="0" max="11" data-field="heightIn" required></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q-step" data-step="3" hidden>
+      <legend data-i18n="quiz.q3">Tu peso y medidas de hoy</legend>
+      <p class="hint" data-i18n="quiz.q3hint">Solo para conocerte y adaptar las porciones. No hay respuestas buenas ni malas.</p>
+      <div class="row">
+        <label class="field"><span><span data-i18n="f.weight">Peso</span> <span class="u" data-unit="w"></span></span><input type="number" inputmode="decimal" min="30" max="770" step="0.1" data-field="weight" required></label>
+        <label class="field"><span><span data-i18n="f.waist">Cintura</span> <span class="u" data-unit="l"></span></span><input type="number" inputmode="decimal" min="15" max="250" step="0.5" data-field="waist" required></label>
+        <label class="field"><span><span data-i18n="f.hip">Cadera (opcional)</span> <span class="u" data-unit="l"></span></span><input type="number" inputmode="decimal" min="15" max="250" step="0.5" data-field="hip"></label>
+      </div>
+    </fieldset>
+
+    <fieldset class="q-step" data-step="4" hidden>
+      <legend data-i18n="quiz.q4">¿Cómo quieres recibir tu plan?</legend>
+      <div class="choices">
+        <label class="choice"><input type="radio" name="q-mode" value="A" data-field="mode" required><span><b data-i18n="mode.A">Con productos congelados entregados</b><small data-i18n="mode.Ad">Te los llevamos si estás en nuestra zona de entrega. La confirmamos antes de que pagues.</small></span></label>
+        <label class="choice"><input type="radio" name="q-mode" value="B" data-field="mode"><span><b data-i18n="mode.B">Solo mentoría, sin envío</b><small data-i18n="mode.Bd">Tú preparas las recetas con nuestra guía. Funciona en cualquier país.</small></span></label>
+      </div>
+    </fieldset>
+
+    <div class="q-result" id="q-result" hidden tabindex="-1">
+      <p class="q-result-kicker" data-i18n="quiz.resultK">Te recomendamos</p>
+      <p class="q-result-plan"><span id="q-rec-days">15</span> <span data-i18n="days">días</span></p>
+      <p id="q-rec-why"></p>
+    </div>
+
+    <div class="q-actions">
+      <button type="button" class="link" id="q-back" hidden data-i18n="back">Atrás</button>
+      <button type="submit" class="btn btn-primary" id="q-next">Siguiente</button>
+    </div>
+  </form>
+</section>
+
+<!-- PLANES + PAGO -->
+<section class="plans" id="planes" aria-labelledby="plans-title">
+  <div class="plans-head">
+    <h2 id="plans-title" data-i18n="plans.title">Planes</h2>
+    <p data-i18n="plans.lead">Un mismo acompañamiento, tres duraciones. Precios en dólares, pago único.</p>
+  </div>
+
+  <ol class="stepper" aria-label="Pasos de inscripción" data-i18n-aria="stepper">
+    <li data-goto="1" aria-current="step"><span data-i18n="st.1">Plan</span></li>
+    <li data-goto="2"><span data-i18n="st.2">Tus datos</span></li>
+    <li data-goto="3"><span data-i18n="st.3">Revisar y pagar</span></li>
+  </ol>
+
+  <div class="checkout">
+    <form id="order" class="co-panels" novalidate>
+      <!-- 1. Plan -->
+      <div class="co-panel" data-panel="1">
+        <fieldset class="days">
+          <legend data-i18n="plans.days">Duración</legend>
+          <label><input type="radio" name="plan" value="7"><span class="d-num">7</span><span class="d-lbl" data-i18n="days">días</span></label>
+          <label><input type="radio" name="plan" value="15" checked><span class="d-num">15</span><span class="d-lbl" data-i18n="days">días</span></label>
+          <label><input type="radio" name="plan" value="30"><span class="d-num">30</span><span class="d-lbl" data-i18n="days">días</span></label>
+        </fieldset>
+        <fieldset class="modes">
+          <legend data-i18n="plans.mode">Modalidad</legend>
+          <label class="choice"><input type="radio" name="mode" value="A" data-field="mode"><span><b data-i18n="mode.A">Con productos congelados entregados</b><small data-i18n="mode.Ad">Te los llevamos si estás en nuestra zona de entrega. La confirmamos antes de que pagues.</small></span></label>
+          <label class="choice"><input type="radio" name="mode" value="B" data-field="mode" checked><span><b data-i18n="mode.B">Solo mentoría, sin envío</b><small data-i18n="mode.Bd">Tú preparas las recetas con nuestra guía. Funciona en cualquier país.</small></span></label>
+        </fieldset>
+        <div class="co-actions">
+          <button type="button" class="btn btn-primary" data-next="2" data-i18n="plans.cta1">Continuar con este plan</button>
+        </div>
+      </div>
+
+      <!-- 2. Datos -->
+      <div class="co-panel" data-panel="2" hidden>
+        <fieldset>
+          <legend data-i18n="f.contact">Contacto</legend>
+          <div class="row">
+            <label class="field"><span data-i18n="f.name">Nombre completo</span><input name="name" autocomplete="name" required minlength="2" maxlength="80"></label>
+            <label class="field"><span data-i18n="f.email">Correo</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+            <label class="field"><span data-i18n="f.phone">WhatsApp (con código de país)</span><input name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 \(\)\-]{7,24}" placeholder="+1 305 000 0000"></label>
+            <label class="field"><span data-i18n="f.country">País</span><input name="country" autocomplete="country-name" required maxlength="60"></label>
+          </div>
+          <div class="row" data-when="mode:A">
+            <label class="field"><span data-i18n="f.city">Ciudad</span><input name="city" autocomplete="address-level2" required maxlength="60"></label>
+            <label class="field"><span data-i18n="f.zip">Código postal (para confirmar la entrega)</span><input name="zip" autocomplete="postal-code" required maxlength="12"></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="f.body">Estatura, peso y medidas</legend>
+          <div class="prefill glass" id="prefill" hidden>
+            <p><span data-i18n="pre.t">Ya tenemos tus medidas del quiz:</span> <b id="prefill-text"></b></p>
+            <button type="button" class="link" id="prefill-edit" data-i18n="pre.edit">Corregir</button>
+          </div>
+          <div id="body-fields">
+          <div class="units" role="radiogroup">
+            <label><input type="radio" name="units" value="metric" data-field="units" checked><span data-i18n="units.metric">cm y kg</span></label>
+            <label><input type="radio" name="units" value="imperial" data-field="units"><span data-i18n="units.imperial">pies y libras</span></label>
+          </div>
+          <div class="row">
+            <label class="field" data-when="units:metric"><span data-i18n="f.heightCm">Estatura (cm)</span><input type="number" inputmode="decimal" min="100" max="250" step="0.5" data-field="heightCm" required></label>
+            <label class="field" data-when="units:imperial"><span data-i18n="f.ft">Pies</span><input type="number" inputmode="numeric" min="3" max="8" data-field="heightFt" required></label>
+            <label class="field" data-when="units:imperial"><span data-i18n="f.in">Pulgadas</span><input type="number" inputmode="numeric" min="0" max="11" data-field="heightIn" required></label>
+            <label class="field"><span><span data-i18n="f.weight">Peso</span> <span class="u" data-unit="w"></span></span><input type="number" inputmode="decimal" min="30" max="770" step="0.1" data-field="weight" required></label>
+            <label class="field"><span><span data-i18n="f.waist">Cintura</span> <span class="u" data-unit="l"></span></span><input type="number" inputmode="decimal" min="15" max="250" step="0.5" data-field="waist" required></label>
+            <label class="field"><span><span data-i18n="f.hip">Cadera (opcional)</span> <span class="u" data-unit="l"></span></span><input type="number" inputmode="decimal" min="15" max="250" step="0.5" data-field="hip"></label>
+          </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="f.more">Para tu primera videollamada</legend>
+          <label class="field"><span data-i18n="f.allergies">Alergias o intolerancias (si no tienes, déjalo vacío)</span><textarea name="allergies" rows="2" maxlength="300"></textarea></label>
+          <label class="field"><span data-i18n="f.schedule">¿Qué días y horas te quedan bien para la videollamada?</span><textarea name="schedule" rows="2" maxlength="200" required minlength="3" placeholder="Ej.: martes o jueves después de las 6 p. m." data-i18n-ph="f.schedulePh"></textarea></label>
+          <p class="hint"><span data-i18n="f.tz">Tu zona horaria:</span> <b id="tz"></b></p>
+        </fieldset>
+        <p class="zone-msg" id="zone-msg" role="alert" hidden></p>
+        <div class="co-actions">
+          <button type="button" class="link" data-next="1" data-i18n="back">Atrás</button>
+          <button type="button" class="btn btn-primary" data-next="3" data-i18n="plans.cta2">Revisar mi inscripción</button>
+        </div>
+      </div>
+
+      <!-- 3. Revisar y pagar -->
+      <div class="co-panel" data-panel="3" hidden>
+        <h3 data-i18n="review.title">Revisa antes de pagar</h3>
+        <dl class="review" id="review"></dl>
+        <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="review.terms">Leí y acepto los <a href="/terminos.html" target="_blank">Términos</a>, la <a href="/privacidad.html" target="_blank">Política de privacidad</a> y la <a href="/envios.html" target="_blank">Política de envíos</a>.</span></label>
+        <label class="check"><input type="checkbox" name="adult" required><span data-i18n="review.adult">Soy mayor de 18 años, o tengo la autorización de mi madre, padre o tutor legal.</span></label>
+        <p class="hint" data-i18n="review.health">JDTox es acompañamiento educativo sobre hábitos y alimentación. No es un tratamiento médico ni reemplaza a tu médico.</p>
+        <p class="pay-error" id="pay-error" role="alert" hidden></p>
+        <div class="co-actions">
+          <button type="button" class="link" data-next="2" data-i18n="back">Atrás</button>
+          <button type="submit" class="btn btn-primary" id="pay-btn"><span data-i18n="review.pay">Pagar</span> <span class="pay-amt"></span></button>
+        </div>
+        <p class="secure" data-i18n="review.secure">El pago lo procesa Stripe. Los datos de tu tarjeta nunca pasan por nuestro servidor. Tu plan se activa cuando el pago se confirma completo.</p>
+      </div>
+    </form>
+
+    <aside class="summary" aria-labelledby="sum-title">
+      <h3 id="sum-title" class="sr-only" data-i18n="sum.title">Resumen</h3>
+      <p class="sum-plan"><span id="sum-days">15</span> <span data-i18n="days">días</span></p>
+      <p class="sum-mode" id="sum-mode"></p>
+      <p class="sum-price" aria-live="polite"><span class="cur">US$</span><output id="sum-price">382</output></p>
+      <p class="sum-day" id="sum-day"></p>
+      <details class="sum-incl" open>
+        <summary data-i18n="sum.incl">Qué incluye</summary>
+        <ul id="sum-incl"></ul>
+      </details>
+    </aside>
+  </div>
+</section>
+
+<!-- PROFESIONALES -->
+<section class="pros" id="profesionales" aria-labelledby="pros-title">
+  <h2 id="pros-title" data-i18n="pros.title">Quiénes te acompañan</h2>
+  <p class="lead" data-i18n="pros.lead">Personas reales que vas a ver en la videollamada.</p>
+  <ul class="pros-list" id="pros-list"></ul>
+</section>
+
+<!-- NOSOTROS -->
+<section class="about" id="nosotros" aria-labelledby="about-title" data-bloom="tl br">
+  <h2 id="about-title" data-i18n="about.title">Empezamos en una cocina, no en una oficina</h2>
+  <ol class="timeline">
+    <li>
+      <p class="year">2017</p>
+      <p data-i18n="about.2017">Las primeras recetas salieron de la barra de El Bendito Bar de la Séptima, un gastropub en Bogotá. La gente volvía por los jugos y empezó a preguntar cómo comer mejor en casa.</p>
+      <figure class="photo" data-photo="bar"><figcaption data-i18n="photo.bar">Espacio para foto real: El Bendito Bar de la Séptima</figcaption></figure>
+    </li>
+    <li>
+      <p class="year" data-i18n="about.yearCom">La comunidad</p>
+      <p data-i18n="about.com">Las preguntas se volvieron una comunidad de 122.000 personas en Facebook. Ahí entendimos que lo que más servía no era un jugo suelto, sino alguien que acompañara el proceso.</p>
+    </li>
+    <li>
+      <p class="year" data-i18n="about.yearNow">Hoy</p>
+      <p data-i18n="about.now">Desde Miami acompañamos por videollamada a personas de cualquier país, en español o inglés, con planes de 7, 15 y 30 días.</p>
+      <figure class="photo" data-photo="kitchen"><figcaption data-i18n="photo.kitchen">Espacio para foto real: la cocina de JDTox en Miami</figcaption></figure>
+    </li>
+  </ol>
+</section>
+
+<!-- COMUNIDAD -->
+<section class="community" id="comunidad" aria-labelledby="com-title" data-bloom="tr">
+  <h2 id="com-title" data-i18n="com.title">Lo que dice la comunidad</h2>
+  <dl class="stats">
+    <div><dt data-i18n="com.followers">seguidores en Facebook</dt><dd>122.000</dd></div>
+    <div><dt data-i18n="com.reviews">reseñas</dt><dd>18</dd></div>
+    <div><dt data-i18n="com.recommend">nos recomienda</dt><dd>96%</dd></div>
+  </dl>
+  <ul class="reviews" id="reviews"></ul>
+  <a class="btn btn-ghost" id="fb-reviews" href="#" target="_blank" rel="noopener" data-i18n="com.cta">Leer las reseñas en Facebook</a>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto" aria-labelledby="contact-title" data-bloom="bl">
+  <h2 id="contact-title" data-i18n="contact.title">¿Tienes una duda antes de empezar?</h2>
+  <p class="lead" data-i18n="contact.lead">Escríbenos. Te responde una persona del equipo, no un robot.</p>
+  <a class="btn btn-primary" data-wa-link href="#" target="_blank" rel="noopener" data-i18n="contact.wa">Escribir por WhatsApp</a>
+  <p class="contact-alt"><span data-i18n="contact.or">O por correo:</span> <a data-cfg-href="mailto" data-cfg="contactEmail" href="#"></a></p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-brand"><span class="logo logo-lg" role="img" aria-label="JDTox, un estilo de vida saludable"></span></p>
+  <p class="disclaimer" data-i18n="foot.disclaimer">JDTox ofrece acompañamiento educativo sobre hábitos y alimentación. No diagnostica, no trata enfermedades y no garantiza resultados de peso ni de salud. Si tienes una condición médica, estás embarazada o tomas medicamentos, consulta a tu médico antes de cambiar tu alimentación.</p>
+  <p class="disclaimer" data-i18n="rec.allergy">Aviso de alergias: nuestras recetas pueden contener frutos secos (almendra), gluten (avena), cítricos y otros alérgenos. Si tienes alguna alergia o intolerancia, cuéntanos en tu ficha y consulta a tu médico.</p>
+  <nav aria-label="Legal" class="foot-links">
+    <a href="/privacidad.html" data-i18n="legal.privacy">Privacidad</a>
+    <a href="/terminos.html" data-i18n="legal.terms">Términos</a>
+    <a href="/envios.html" data-i18n="legal.shipping">Envíos</a>
+    <a data-cfg-href="facebookUrl" href="#" target="_blank" rel="noopener">Facebook</a>
+  </nav>
+  <p class="small">© <span data-year></span> <span data-cfg="legalName"></span>. jdtox.com</p>
+</footer>
+
+<a class="wa-float" data-wa-link href="#" target="_blank" rel="noopener" hidden aria-label="Escribir por WhatsApp" data-i18n-aria="contact.wa">
+  <svg aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span>
+</a>
+</body>
+</html>

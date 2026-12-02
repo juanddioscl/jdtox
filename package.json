@@ -1,0 +1,16 @@
+{
+  "name": "jdtox-web",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "gsap": "^3.15.1",
+    "sharp": "^0.35.6"
+  }
+}

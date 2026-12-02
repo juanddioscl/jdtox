@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gracias · JDTox</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site-config.js" defer></script>
+  <script src="/common.js" defer></script>
+  <script src="/gracias.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/" aria-label="JDTox"><span class="logo" aria-hidden="true"></span></a>
+  <div class="lang nav" role="group" aria-label="Idioma / Language"><button type="button" data-set-lang="es">ES</button><button type="button" data-set-lang="en">EN</button></div>
+</header>
+<main class="legal thanks" aria-live="polite">
+  <!-- Mientras se consulta el pago -->
+  <div id="st-loading">
+    <p data-lang="es">Confirmando tu pago…</p><p data-lang="en">Confirming your payment…</p>
+  </div>
+
+  <div id="st-paid" hidden>
+    <h1><span data-lang="es">Listo, <span class="fname"></span>. Ya no lo haces solo.</span><span data-lang="en">Done, <span class="fname"></span>. You're not doing this alone anymore.</span></h1>
+    <div id="for-plan">
+      <p data-lang="es">Tu pago del plan de <b class="plan"></b> días está confirmado. Te enviamos un correo con el resumen, y Stripe te envía el recibo oficial.</p>
+      <p data-lang="en">Your payment for the <b class="plan"></b>-day plan is confirmed. We sent you an email with the summary, and Stripe sends the official receipt.</p>
+    </div>
+    <div id="for-program" hidden>
+      <p data-lang="es">Tu pago del programa está confirmado. Te escribiremos por correo y WhatsApp con tu acceso y los siguientes pasos, y Stripe te envía el recibo oficial.</p>
+      <p data-lang="en">Your payment for the program is confirmed. We will email and WhatsApp you your access and next steps, and Stripe sends the official receipt.</p>
+    </div>
+    <div id="cal" hidden>
+      <a class="btn btn-primary" id="cal-link" href="#" target="_blank" rel="noopener"><span data-lang="es">Agendar mi primera videollamada</span><span data-lang="en">Book my first video call</span></a>
+    </div>
+    <p id="no-cal" data-lang="es">Te escribiremos por WhatsApp para agendar tu primera videollamada en los horarios que nos diste.</p>
+    <p id="no-cal-en" data-lang="en">We'll message you on WhatsApp to book your first video call at the times you gave us.</p>
+  </div>
+
+  <div id="st-pending" hidden>
+    <h1><span data-lang="es">Tu pago aún se está procesando</span><span data-lang="en">Your payment is still processing</span></h1>
+    <p data-lang="es">Algunos métodos de pago tardan un poco. Tu plan se activa cuando el pago se confirme completo, y te avisaremos por correo.</p>
+    <p data-lang="en">Some payment methods take a little longer. Your plan is activated once the full payment is confirmed, and we'll let you know by email.</p>
+  </div>
+
+  <div id="st-error" hidden>
+    <h1><span data-lang="es">No pudimos confirmar tu pago desde aquí</span><span data-lang="en">We couldn't confirm your payment from here</span></h1>
+    <p data-lang="es">Si pagaste, revisa tu correo: ahí llega el recibo de Stripe. Si tienes dudas, escríbenos y lo revisamos.</p>
+    <p data-lang="en">If you paid, check your email for the Stripe receipt. If you have questions, message us and we'll check.</p>
+  </div>
+
+  <p><a class="link" data-wa-link href="#" target="_blank" rel="noopener"><span data-lang="es">Escribir por WhatsApp</span><span data-lang="en">Message us on WhatsApp</span></a></p>
+</main>
+</body>
+</html>

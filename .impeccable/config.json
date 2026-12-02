@@ -1,0 +1,107 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-02T01:39:21.751Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/privacidad.html"
+        ],
+        "createdAt": "2026-12-02T01:39:21.908Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/terminos.html"
+        ],
+        "createdAt": "2026-12-02T01:39:22.063Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/envios.html"
+        ],
+        "createdAt": "2026-12-02T01:39:22.217Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/gracias.html"
+        ],
+        "createdAt": "2026-12-02T01:39:22.374Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/404.html"
+        ],
+        "createdAt": "2026-12-02T01:39:22.553Z",
+        "reason": "brief del usuario pide explícitamente paleta verde JDTox + crema + acento remolacha"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-02T01:39:22.708Z",
+        "reason": "falso positivo: .units es un selector de pastilla; el texto va dentro de spans con padding .55rem 1rem, verificado en captura"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-02T02:06:33.852Z",
+        "reason": "L293 es h3 .sr-only (oculto visualmente); pastillas de jugo oscurecidas a rgba(16,28,20,.52) bajo texto crema, verificado"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "public/privacidad.html"
+        ],
+        "createdAt": "2026-12-02T02:25:08.980Z",
+        "reason": "pie .foot: texto #EAF5E4 (.small al 80%) sobre verde #0E6B3B, contraste ~5.5:1; el detector no ve el fondo del pie"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "public/terminos.html"
+        ],
+        "createdAt": "2026-12-02T02:25:09.163Z",
+        "reason": "pie .foot: texto #EAF5E4 (.small al 80%) sobre verde #0E6B3B, contraste ~5.5:1; el detector no ve el fondo del pie"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "public/envios.html"
+        ],
+        "createdAt": "2026-12-02T02:25:09.346Z",
+        "reason": "pie .foot: texto #EAF5E4 (.small al 80%) sobre verde #0E6B3B, contraste ~5.5:1; el detector no ve el fondo del pie"
+      }
+    ]
+  }
+}

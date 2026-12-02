@@ -1,0 +1,7 @@
+node_modules
+.env
+.env.local
+.vercel
+.claude/settings.local.json
+.impeccable/hook.cache.json
+*.log
