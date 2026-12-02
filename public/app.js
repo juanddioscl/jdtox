@@ -297,7 +297,7 @@
       timezone: tz, lang: jd.lang, acceptTerms: true, adult: true,
     };
     try {
-      const res = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
+      const res = await fetch('api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.url) { location.href = data.url; return; }
       payError(data.error);
@@ -387,7 +387,7 @@
     btn.disabled = true;
     btn.textContent = T().paying;
     try {
-      const res = await fetch('/api/checkout', {
+      const res = await fetch('api/checkout', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           program, lang: jd.lang,

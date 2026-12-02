@@ -4,7 +4,7 @@
   const id = new URLSearchParams(location.search).get('session_id');
   if (!id) return show('error');
   try {
-    const res = await fetch(`/api/session?session_id=${encodeURIComponent(id)}`);
+    const res = await fetch(`api/session?session_id=${encodeURIComponent(id)}`);
     const s = await res.json();
     if (!res.ok) return show('error');
     if (!s.paid) return show('pending');

@@ -12,7 +12,7 @@ window.JDTOX = {
   instagramUrl: '', // opcional
   lastLegalUpdate: '1 de diciembre de 2026',
 
-  // Profesionales: reemplaza nombre, rol y credencial. photo: ruta en /img/ (ej. '/img/ana.webp') o ''.
+  // Profesionales: reemplaza nombre, rol y credencial. photo: ruta en /img/ (ej. 'img/ana.webp') o ''.
   professionals: [
     { name: '[POR CONFIRMAR: nombre]', role: { es: 'Fundador y mentor', en: 'Founder and mentor' }, credential: '[POR CONFIRMAR: credenciales]', photo: '' },
     { name: '[POR CONFIRMAR: nombre]', role: { es: 'Nutricionista', en: 'Nutritionist' }, credential: '[POR CONFIRMAR: título y matrícula profesional]', photo: '' },

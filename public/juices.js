@@ -405,7 +405,7 @@ void main(){
       el.append(Object.assign(document.createElement('b'), { textContent: p.slice(0, k + 1) }), p.slice(k + 1));
       return el;
     }));
-    bottle.src = `/img/botella-${id}.webp`;
+    bottle.src = `img/botella-${id}.webp`;
     list.replaceChildren(...JUICES[id].map((img, i) => {
       const li = document.createElement('li');
       const b = document.createElement('button');
@@ -413,7 +413,7 @@ void main(){
       b.className = 'ing';
       b.setAttribute('aria-expanded', 'false');
       // nombres de archivo fijos de este archivo, nunca datos del usuario
-      b.innerHTML = `<img src="/img/ing/${img}.webp" alt="" width="200" height="200"><span class="ing-tip glass" role="tooltip"><b></b><small></small></span>`;
+      b.innerHTML = `<img src="img/ing/${img}.webp" alt="" width="200" height="200"><span class="ing-tip glass" role="tooltip"><b></b><small></small></span>`;
       b.querySelector('b').textContent = t.layers[i][0];
       b.querySelector('small').textContent = t.layers[i][1];
       li.append(b);

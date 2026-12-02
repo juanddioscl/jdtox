@@ -8,7 +8,7 @@
   window.jd = {
     get lang() { return lang; },
     t: (k) => window.I18N?.dyn?.[lang]?.[k],
-    api: fetch('/api/config').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    api: fetch('api/config').then((r) => (r.ok ? r.json() : null)).catch(() => null),
     waLink: (number, text) => `https://wa.me/${number}?text=${encodeURIComponent(text)}`,
   };
 

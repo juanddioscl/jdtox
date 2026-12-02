@@ -18,10 +18,10 @@
   <meta property="og:locale" content="es_ES">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="/fonts/gloock-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/img/botella-verde.webp" as="image" fetchpriority="high">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/gloock-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="img/botella-verde.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,13 +38,13 @@
     ]
   }
   </script>
-  <script src="/site-config.js" defer></script>
-  <script src="/i18n.js" defer></script>
-  <script src="/common.js" defer></script>
-  <script src="/vendor/gsap.min.js" defer></script>
-  <script src="/vendor/ScrollTrigger.min.js" defer></script>
-  <script src="/app.js" defer></script>
-  <script src="/juices.js" defer></script>
+  <script src="site-config.js" defer></script>
+  <script src="i18n.js" defer></script>
+  <script src="common.js" defer></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="juices.js" defer></script>
 </head>
 <body data-recipe="verde">
 <div class="leaves" id="leaves" aria-hidden="true"></div>
@@ -64,7 +64,7 @@
 </svg>
 
 <header class="top">
-  <a class="brand" href="/" aria-label="JDTox, inicio"><span class="logo" aria-hidden="true"></span></a>
+  <a class="brand" href="./" aria-label="JDTox, inicio"><span class="logo" aria-hidden="true"></span></a>
   <nav class="nav" aria-label="Principal">
     <details class="menu">
       <summary data-i18n="menu">Menú</summary>
@@ -92,9 +92,9 @@
     <span class="logo logo-hero" role="img" aria-label="JDTox, un estilo de vida saludable"></span>
     <div class="carousel" id="carousel" role="group" aria-label="Jugos JDTox" data-i18n-aria="rec.pick">
       <div class="ring" id="ring">
-        <button type="button" class="bottle-card" data-juice="verde" aria-label="Abrir el jugo Verde" data-i18n-aria="open.verde"><span class="floor"></span><img class="bottle-img" src="/img/botella-verde.webp" width="364" height="900" alt="" fetchpriority="high"></button>
-        <button type="button" class="bottle-card" data-juice="rojo" aria-label="Abrir el jugo Rojo" data-i18n-aria="open.rojo"><span class="floor"></span><img class="bottle-img" src="/img/botella-rojo.webp" width="352" height="900" alt=""></button>
-        <button type="button" class="bottle-card" data-juice="blanco" aria-label="Abrir el jugo Blanco" data-i18n-aria="open.blanco"><span class="floor"></span><img class="bottle-img" src="/img/botella-blanco.webp" width="350" height="900" alt=""></button>
+        <button type="button" class="bottle-card" data-juice="verde" aria-label="Abrir el jugo Verde" data-i18n-aria="open.verde"><span class="floor"></span><img class="bottle-img" src="img/botella-verde.webp" width="364" height="900" alt="" fetchpriority="high"></button>
+        <button type="button" class="bottle-card" data-juice="rojo" aria-label="Abrir el jugo Rojo" data-i18n-aria="open.rojo"><span class="floor"></span><img class="bottle-img" src="img/botella-rojo.webp" width="352" height="900" alt=""></button>
+        <button type="button" class="bottle-card" data-juice="blanco" aria-label="Abrir el jugo Blanco" data-i18n-aria="open.blanco"><span class="floor"></span><img class="bottle-img" src="img/botella-blanco.webp" width="350" height="900" alt=""></button>
       </div>
     </div>
     <div class="orbit-ui">
@@ -120,7 +120,7 @@
     <button type="button" class="glass compo-close" id="compo-close" aria-label="Cerrar" data-i18n-aria="close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
     <div class="compo-scene" id="compo-scene">
       <span class="splash" aria-hidden="true"></span>
-      <img class="compo-bottle" id="compo-bottle" src="/img/botella-verde.webp" alt="" width="364" height="900">
+      <img class="compo-bottle" id="compo-bottle" src="img/botella-verde.webp" alt="" width="364" height="900">
       <ul class="ings" id="ings"></ul>
     </div>
     <div class="glass compo-info">
@@ -149,7 +149,7 @@
   </div>
   <ul class="progs" id="programas">
     <li class="prog glass" data-program="mentoria">
-      <img class="prog-art" src="/img/prog-mentoria.webp" alt="" width="610" height="662" loading="lazy" decoding="async">
+      <img class="prog-art" src="img/prog-mentoria.webp" alt="" width="610" height="662" loading="lazy" decoding="async">
       <p class="prog-tag" data-i18n="prog.mentoria.tag">Incluye 3 meses gratis de la App JDTox</p>
       <h3 data-i18n="prog.mentoria.n">Mentoría + App JDTox</h3>
       <p class="prog-price"><span class="cur">US$</span><b data-price="mentoria">180</b> <small data-i18n="prog.once">pago único</small></p>
@@ -163,7 +163,7 @@
       <button type="button" class="btn btn-primary" data-buy="mentoria" data-i18n="prog.buy">Comprar</button>
     </li>
     <li class="prog glass" data-program="exito">
-      <img class="prog-art" src="/img/prog-exito.webp" alt="" width="558" height="618" loading="lazy" decoding="async">
+      <img class="prog-art" src="img/prog-exito.webp" alt="" width="558" height="618" loading="lazy" decoding="async">
       <p class="prog-tag" data-i18n="prog.exito.tag">Cuerpo, hábitos y mentalidad</p>
       <h3 data-i18n="prog.exito.n">Programa Vida Exitosa</h3>
       <p class="prog-price"><span class="cur">US$</span><b data-price="exito">650</b> <small data-i18n="prog.once">pago único</small></p>
@@ -199,9 +199,9 @@
           <div class="ps ps-2">
             <p class="ps-head"><b data-i18n="app.meals">Comidas</b><span data-i18n="app.guide">Tu guía</span></p>
             <ul class="ps-meals">
-              <li><img src="/img/ing/avena.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m1t">Desayuno</small><b data-i18n="app.m1">Avena con banano y canela</b></span></li>
-              <li><img src="/img/ing/fresa.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m2t">Media mañana</small><b data-i18n="app.m2">Jugo Rojo</b></span></li>
-              <li><img src="/img/ing/espinaca.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m3t">Almuerzo</small><b data-i18n="app.m3">Bowl verde con espinaca</b></span></li>
+              <li><img src="img/ing/avena.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m1t">Desayuno</small><b data-i18n="app.m1">Avena con banano y canela</b></span></li>
+              <li><img src="img/ing/fresa.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m2t">Media mañana</small><b data-i18n="app.m2">Jugo Rojo</b></span></li>
+              <li><img src="img/ing/espinaca.webp" alt="" width="200" height="200" loading="lazy"><span><small data-i18n="app.m3t">Almuerzo</small><b data-i18n="app.m3">Bowl verde con espinaca</b></span></li>
             </ul>
           </div>
           <div class="ps ps-3">
@@ -262,7 +262,7 @@
         <label class="field"><span data-i18n="f.phone">WhatsApp (con código de país)</span><input name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 \(\)\-]{7,24}" placeholder="+1 305 000 0000"></label>
         <label class="field"><span data-i18n="f.country">País</span><input name="country" autocomplete="country-name" required maxlength="60"></label>
       </div>
-      <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="buy.terms">Leí y acepto los <a href="/terminos.html" target="_blank">Términos</a> y la <a href="/privacidad.html" target="_blank">Política de privacidad</a>.</span></label>
+      <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="buy.terms">Leí y acepto los <a href="terminos.html" target="_blank">Términos</a> y la <a href="privacidad.html" target="_blank">Política de privacidad</a>.</span></label>
       <label class="check"><input type="checkbox" name="adult" required><span data-i18n="review.adult">Soy mayor de 18 años, o tengo la autorización de mi madre, padre o tutor legal.</span></label>
       <p class="pay-error" id="buy-error" role="alert" hidden></p>
       <button type="submit" class="btn btn-primary" id="buy-pay" data-i18n="buy.pay">Ir al pago</button>
@@ -435,7 +435,7 @@
       <div class="co-panel" data-panel="3" hidden>
         <h3 data-i18n="review.title">Revisa antes de pagar</h3>
         <dl class="review" id="review"></dl>
-        <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="review.terms">Leí y acepto los <a href="/terminos.html" target="_blank">Términos</a>, la <a href="/privacidad.html" target="_blank">Política de privacidad</a> y la <a href="/envios.html" target="_blank">Política de envíos</a>.</span></label>
+        <label class="check"><input type="checkbox" name="acceptTerms" required><span data-i18n="review.terms">Leí y acepto los <a href="terminos.html" target="_blank">Términos</a>, la <a href="privacidad.html" target="_blank">Política de privacidad</a> y la <a href="envios.html" target="_blank">Política de envíos</a>.</span></label>
         <label class="check"><input type="checkbox" name="adult" required><span data-i18n="review.adult">Soy mayor de 18 años, o tengo la autorización de mi madre, padre o tutor legal.</span></label>
         <p class="hint" data-i18n="review.health">JDTox es acompañamiento educativo sobre hábitos y alimentación. No es un tratamiento médico ni reemplaza a tu médico.</p>
         <p class="pay-error" id="pay-error" role="alert" hidden></p>
@@ -516,9 +516,9 @@
   <p class="disclaimer" data-i18n="foot.disclaimer">JDTox ofrece acompañamiento educativo sobre hábitos y alimentación. No diagnostica, no trata enfermedades y no garantiza resultados de peso ni de salud. Si tienes una condición médica, estás embarazada o tomas medicamentos, consulta a tu médico antes de cambiar tu alimentación.</p>
   <p class="disclaimer" data-i18n="rec.allergy">Aviso de alergias: nuestras recetas pueden contener frutos secos (almendra), gluten (avena), cítricos y otros alérgenos. Si tienes alguna alergia o intolerancia, cuéntanos en tu ficha y consulta a tu médico.</p>
   <nav aria-label="Legal" class="foot-links">
-    <a href="/privacidad.html" data-i18n="legal.privacy">Privacidad</a>
-    <a href="/terminos.html" data-i18n="legal.terms">Términos</a>
-    <a href="/envios.html" data-i18n="legal.shipping">Envíos</a>
+    <a href="privacidad.html" data-i18n="legal.privacy">Privacidad</a>
+    <a href="terminos.html" data-i18n="legal.terms">Términos</a>
+    <a href="envios.html" data-i18n="legal.shipping">Envíos</a>
     <a data-cfg-href="facebookUrl" href="#" target="_blank" rel="noopener">Facebook</a>
   </nav>
   <p class="small">© <span data-year></span> <span data-cfg="legalName"></span>. jdtox.com</p>
